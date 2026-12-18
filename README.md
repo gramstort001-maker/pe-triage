@@ -49,7 +49,7 @@ The tool outputs hints, not conclusions; always verify manually.
 ## 配套中文手册
 本仓库是《逆向工程自动化实战包》的免费开源脚本之一。完整版含 Ghidra headless 批量分析、3 个 Ghidra 脚本、3 个 Crackme 实战解析与 30 天文字答疑：
 
-**→ 完整手册 + 脚本包（早鸟 ¥49，7 天无理由退款）：`https://m.tb.cn/h.jvmof0J?tk=MiGK6Ms26EE`**
+**→ 完整手册 + 脚本包（早鸟 ¥49，7 天无理由退款）：https://m.tb.cn/h.jvmof0J?tk=MiGK6Ms26EE**
 
 ## License
 MIT — see [LICENSE](LICENSE).
